@@ -1,0 +1,10 @@
+# ETF HMM Engine — 의존성 (버전 하한 명시)
+# 정확한 재현은 requirements-lock.txt(pip freeze 산출물)를 사용할 것 — 런북 §7 참조
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3        # PCA, StandardScaler (HMM 전처리 — 버전 업 시 재검증 필요)
+yfinance>=0.2.40         # ETF 월간 가격
+pandas-datareader>=0.10  # FRED 1차 경로 (CSV 폴백 내장)
+streamlit>=1.30          # app_v8_pipeline.py UI
+# 선택 (P3 교차검증 전용 — 없어도 엔진은 내장 numpy HMM으로 동작)
+hmmlearn>=0.3

@@ -1,0 +1,14 @@
+{"ts": "2026-07-09T01:51:17", "mode": "p2_validate", "start": "1990-01-01", "end": null, "config_hash": "b0d4267a4704", "tables_hash": "5010d1cad0e2", "summary": "구조오류 []건"}
+{"ts": "2026-07-09T02:03:00", "mode": "p2_validate", "start": "1990-01-01", "end": null, "config_hash": "b0d4267a4704", "tables_hash": "5010d1cad0e2", "summary": "구조오류 []건"}
+{"ts": "2026-07-09T10:38:05", "mode": "p4_grid", "start": "1990-01-01", "end": null, "config_hash": "b0d4267a4704", "tables_hash": "5010d1cad0e2", "summary": "PASS 9/W 4/F 0 | 셀 P10/W5/F0 | synth"}
+{"ts": "2026-07-09T11:11:35", "mode": "p5_krwtax", "start": "1990-01-01", "end": null, "config_hash": "b0d4267a4704", "tables_hash": "5010d1cad0e2", "summary": "K2 WARN / K3 WARN"}
+{"ts": "2026-07-09T13:27:23", "mode": "p5_krwtax", "start": "1990-01-01", "end": null, "config_hash": "765aa953b27c", "tables_hash": "5010d1cad0e2", "summary": "K2 WARN / K3 WARN"}
+{"ts": "2026-07-09T13:59:45", "mode": "p2_validate", "start": "1990-01-01", "end": null, "config_hash": "765aa953b27c", "tables_hash": "5010d1cad0e2", "summary": "구조오류 0건"}
+{"ts": "2026-07-09T13:59:47", "mode": "p2_validate", "start": "1990-01-01", "end": null, "config_hash": "765aa953b27c", "tables_hash": "5010d1cad0e2", "summary": "구조오류 0건"}
+{"ts": "2026-07-09T14:24:52", "mode": "p2_validate", "start": "1990-01-01", "end": null, "config_hash": "e92f80ddaf67", "tables_hash": "5010d1cad0e2", "summary": "구조오류 0건"}
+{"ts": "2026-07-09T15:51:20", "mode": "p6_testbed", "start": "1990-01-01", "end": "2026-06-30", "config_hash": "765aa953b27c", "tables_hash": "5010d1cad0e2", "summary": "테스트베드 비교"}
+{"ts": "2026-07-09T16:12:42", "mode": "p4_recovery", "start": "1990-01-01", "end": null, "config_hash": "d49372ccee61", "tables_hash": "5010d1cad0e2", "summary": "침체 run 3개 | 판정지연 평균 11.3개월"}
+{"ts": "2026-07-09T16:13:03", "mode": "p4_recovery", "start": "1990-01-01", "end": null, "config_hash": "b1e74d1a6876", "tables_hash": "5010d1cad0e2", "summary": "침체 run 3개 | 판정지연 평균 19.7개월"}
+{"ts": "2026-07-09T16:14:15", "mode": "p4_grid", "start": "1990-01-01", "end": null, "config_hash": "b1e74d1a6876", "tables_hash": "5010d1cad0e2", "summary": "PASS 6/W 7/F 0 | 셀 P7/W8/F0"}
+{"ts": "2026-07-09T16:16:37", "mode": "p7_vintage_stress", "start": "1990-01-01", "end": "2026-06-30", "config_hash": "765aa953b27c", "tables_hash": "5010d1cad0e2", "summary": "sigma=0.1 trials=30 flip=100% agree_med=79.7%"}
+{"ts": "2026-07-13T03:41:26", "mode": "p5_krwtax", "start": "1990-01-01", "end": null, "config_hash": "458bfeb837d7", "tables_hash": "5010d1cad0e2", "data_hash": "17081d33938c", "summary": "K2 WARN / K3 WARN"}
